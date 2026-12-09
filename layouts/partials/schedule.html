@@ -1,4 +1,4 @@
-{{ $scheduleData := .Site.Data.schedule }}
+{{ $scheduleData := hugo.Data.schedule }}
 {{ $years := slice }}
 
 {{ range $year, $_data := $scheduleData }}

@@ -15,7 +15,7 @@
         link: direct page link or URL
 -->
 
-{{ range $.Site.Data.menu.menu }}
+{{ range hugo.Data.menu.menu }}
   {{ if .link }}
     <a href="{{.link}}" class="header-menu-item">
       <div class="header-menu-item-label">
@@ -47,7 +47,7 @@
   {{ end }}
 {{ end }}
 
-{{ with $.Site.Data.menu.ctaButton }}
+{{ with hugo.Data.menu.ctaButton }}
   <a href="{{ .link }}" class="site-button">{{ .text }}</a>
 {{ end }}
 

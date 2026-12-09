@@ -5,10 +5,10 @@
 {{ $currentYear := string time.Now.Year}}
 {{ $nextYear := string (add time.Now.Year 1)}}
 {{ $scheduleYear := $currentYear}}
-{{ if isset site.Data.schedule $nextYear }}
+{{ if isset hugo.Data.schedule $nextYear }}
   {{ $scheduleYear = $nextYear}}
 {{ end }}
-{{ $currentSchedule := jsonify (index site.Data.schedule $scheduleYear) }} 
+{{ $currentSchedule := jsonify (index hugo.Data.schedule $scheduleYear) }} 
 {{/* To add: last race results */}}
 
 <div class="hero-announcement-content">

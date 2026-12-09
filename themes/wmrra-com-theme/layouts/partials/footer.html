@@ -1,7 +1,7 @@
 {{ $whatYearIsIt := time.Now.Year }}
 <div class="footer">
   <div class="copyright">©{{ $whatYearIsIt }} WMRRA</div>
-  {{ with $.Site.Data.socialMedia.socialLinks }}
+  {{ with hugo.Data.socialMedia.socialLinks }}
     <div class="footer-links">
       {{ range . }}
         <a aria-label="{{ .name }}" href="{{ .link }}" target="_blank">

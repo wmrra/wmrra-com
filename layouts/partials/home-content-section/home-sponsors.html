@@ -1,4 +1,4 @@
-{{ $sponsorData := index .Site.Data.sponsors.sponsorData }}
+{{ $sponsorData := index hugo.Data.sponsors.sponsorData }}
 
 {{ with $sponsorData }}
   {{ $allSponsors := slice }}
