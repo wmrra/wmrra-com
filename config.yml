@@ -1,5 +1,5 @@
 baseURL: https://wmrra.com
-languageCode: en-us
+locale: en-US
 title: Washington Motorcycle Road Racing Association
 theme: wmrra-com-theme
 #disablePathToLower: true
