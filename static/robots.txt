@@ -1,0 +1,28 @@
+
+# All photos on site are from vendors of ours, this is unneeded traffic.
+User-agent: tphotobot
+Disallow: /
+
+# Blocking as Russia isn't in the target audience of PNW USA Road Racing
+User-agent: YandexBot
+Disallow: /
+
+# Blocking as China isn't really the target audience of PNW USA Road Racing
+User-agent: Sogou web spider
+Disallow: /
+
+User-agent: Sogou inst spider
+Disallow: /
+
+## AI Agents that just eat bandwidth
+# RiverBot
+User-agent: RiverBot
+Disallow: / 
+
+# SpiceHarvester / faustian.trade
+User-agent: SpiceHarvester
+Disallow: /
+
+# PerplexityBot / perplexity.ai
+User-agent: PerplexityBot
+Disallow: /
